@@ -1,6 +1,6 @@
 # Face Detection with OpenCV
 
-A **modular Python project** for fast and accurate face detection in images and video streams. Designed to be more than just a demo — it’s a foundation for future computer vision projects like face recognition or emotion detection.
+A **modular Python project** for fast and accurate face detection in images and video streams. It’s a foundation for future computer vision projects like face recognition or emotion detection.
 
 ---
 
